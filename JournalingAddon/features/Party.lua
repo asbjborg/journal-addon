@@ -103,7 +103,7 @@ Journal.On("PARTY_INVITE_REQUEST", function(inviterName)
 end)
 
 -- Roster changed (TBC anniversary 20505)
-Journal.On("PARTY_MEMBERS_CHANGED", handleRosterUpdate)
+Journal.On("GROUP_ROSTER_UPDATE", handleRosterUpdate)
 
 -- CHAT_MSG_SYSTEM: "You have invited X", "You leave the group.", "You have been removed.", "X has joined.", "X has left."
 -- Use WoW global format strings when available for localization; fallback to English patterns.

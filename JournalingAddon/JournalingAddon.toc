@@ -2,7 +2,7 @@
 ## Title: JournalingAddon
 ## Notes: Session-based journal log.
 ## Author: asbjborg
-## Version: 0.6.31
+## Version: dev-issue-64-party-roster-event
 ## SavedVariables: JournalDB
 
 core/Namespace.lua

@@ -1,5 +1,13 @@
 # Changelog
 
+## [TBD] – issue-64-party-roster-event
+
+### Fixed
+
+- **Use GROUP_ROSTER_UPDATE for party changes** (#64)
+    - Avoids BugSack error from unknown PARTY_MEMBERS_CHANGED
+    - Keeps party join/leave tracking via roster updates
+
 ## [0.6.31] - 2026-02-08
 
 ### Added
